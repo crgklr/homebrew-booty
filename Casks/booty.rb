@@ -1,7 +1,7 @@
 # Written by Booty's release. What is changed here by hand is replaced by the next version.
 cask "booty" do
-  version "0.3.0"
-  sha256 "cb1be808e7bdbc86dd45aee91069bd26e6c7eda6094724dd317c803135d425ea"
+  version "0.3.1"
+  sha256 "e8194ec830d55145129e3882906d10f624a08ef057ec150f35fb1678991e2cff"
 
   url "https://github.com/crgklr/booty/releases/download/v#{version}/Booty.dmg"
   name "Booty"
